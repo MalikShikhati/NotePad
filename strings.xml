@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">NotePad</string>
+    <string name="etEditNote">Enter your notes here.</string>
+    <string name="btMake">Make</string>
+    <string name="btSave">Save</string>
+    <string name="btDelete">Delete</string>
+</resources>
